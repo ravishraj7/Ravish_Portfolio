@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+}
+
+/* Print styles for resume download */
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+  canvas {
+    display: none;
+  }
+  nav {
+    display: none;
+  }
+  section {
+    page-break-inside: avoid;
+    padding: 20px 0 !important;
+  }
+  .text-white\/60, .text-white\/40, .text-white\/50, .text-white\/70, .text-white\/80 {
+    color: #4b5563 !important;
+  }
+  .bg-white\/\[0\.03\], .bg-white\/\[0\.05\], .bg-white\/\[0\.02\] {
+    background-color: transparent !important;
+    border: 1px solid #e5e7eb !important;
+  }
+  button {
+    display: none !important;
+  }
+  .overflow-hidden {
+    height: auto !important;
+    opacity: 1 !important;
+  }
+}

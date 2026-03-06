@@ -1,0 +1,72 @@
+{
+  "basics": {
+    "name": "Ravish Raj",
+    "title": "Aspiring Data Analyst | Student of Data Science",
+    "summary": "I’m currently pursuing B.Tech in Data Science, building my skills in data analytics through multiple hands-on projects. Passionate about technology, problem-solving, and creating smart solutions, I thrive on learning new concepts, adapting to challenges, and staying curious in the fast-paced tech world. Always exploring the next big thing in tech, I’m open to opportunities that push me to grow and make an impact.",
+    "location": "Samalkot, Vishakhapatnam, 533437, Andhra Pradesh, India",
+    "email": "ravishraj813213@gmail.com",
+    "phone": "6299984611",
+    "links": {
+      "LinkedIn": "www.linkedin.com/in/ravishraj7"
+    }
+  },
+  "experience": [
+    {
+      "company": "SkillDzire",
+      "role": "Summer Intern",
+      "dates": "May 2025 - Present (11 months)",
+      "location": "Patna, Bihar, India",
+      "bullets": []
+    },
+    {
+      "company": "TECHNICAL HUB",
+      "role": "Become Coder - Light mode",
+      "dates": "September 2024 - Present (1 year 7 months)",
+      "location": "Andhra Pradesh, India",
+      "bullets": []
+    },
+    {
+      "company": "TECHNICAL HUB",
+      "role": "SkillUp Coder",
+      "dates": "March 2024 - Present (2 years 1 month)",
+      "location": "Andhra Pradesh, India",
+      "bullets": []
+    },
+    {
+      "company": "TECHNICAL HUB",
+      "role": "Ignite Coder",
+      "dates": "September 2023 - January 2025 (1 year 5 months)",
+      "location": "Andhra Pradesh, India",
+      "bullets": ["Working On Coding"]
+    }
+  ],
+  "achievements": [],
+  "projects": [],
+  "skills": [
+    {
+      "category": "Core",
+      "items": ["Python", "MySQL", "MS-Excel", "Tableau", "Power-BI", "Exploratory Data Analysis"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Jawaharlal Nehru Technological University Kakinada (JNTUK)",
+      "degree": "Bachelor of Technology - BTech, Data Science",
+      "dates": "August 2023 - January 2027"
+    },
+    {
+      "institution": "Aditya College Of Engineering & Technology",
+      "degree": "Bachelor of Technology - BTech, Data Science",
+      "dates": "2023"
+    }
+  ],
+  "certifications": [
+    "Deloitte Australia - Data Analytics Job Simulation",
+    "Processing Text with Python Essential Training",
+    "HackerRank",
+    "React Essential Training",
+    "Getting Started with Data Simulation"
+  ],
+  "awards": [],
+  "extra": []
+}
